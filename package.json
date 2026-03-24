@@ -1,0 +1,8 @@
+{
+  "name": "kaxan-api",
+  "version": "1.0.0",
+  "description": "Kaxan Expeditions — Stripe payment backend",
+  "dependencies": {
+    "stripe": "^14.0.0"
+  }
+}
